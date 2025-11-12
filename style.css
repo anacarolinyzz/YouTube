@@ -1,0 +1,81 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #1d1b1b;
+}
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "menu main" ;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 5vw;
+}
+.header {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 50px 1fr;
+    grid-area: header;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.pesquisa {
+    display: grid;
+    grid-row: 1;
+    grid-column: 2;
+    justify-content: center;
+    grid-template-columns: 30vw 1fr;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 350px 40px 50px;
+    border: 3px solid #080707;
+    width: 500px;
+    border-radius: 30%;
+    align-items: center;
+    text-align: center;
+}
+input {
+    border: none;
+    background-color: #1d1b1b;
+}
+
+.menu {
+    grid-area: menu;
+    display: grid;
+    gap: 40px;
+    padding: 40px;
+}
+.menu button {
+    border-radius: 20%;
+}
+img {
+    filter: invert(100%);
+}
+.menu img {
+    width: auto;
+    height: 4vw;
+}
+.header img {
+    width: auto;
+    height: 30px;
+}
+button {
+    border: none;
+    border-radius: 50%; 
+    background-color: #1d1b1b;
+}
+button:hover {
+    background-color: #292626;
+}
+.main {
+    grid-area: main;
+}
