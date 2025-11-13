@@ -12,10 +12,11 @@ body {
     display: grid;
     grid-template-areas: 
     "header header"
+    "menu nav"
     "menu main" ;
     grid-template-columns: 200px 1fr;
     grid-template-rows: 5vw;
-}
+}   
 .header {
     display: grid;
     gap: 10px;
@@ -32,39 +33,68 @@ body {
     justify-content: center;
     grid-template-columns: 30vw 1fr;
 }
-
+.logo {
+    width: auto;
+    height: 5vw;
+    filter: invert(100%)
+}
 form {
     display: grid;
     gap: 10px;
     grid-template-columns: 350px 40px 50px;
-    border: 3px solid #080707;
     width: 500px;
     border-radius: 30%;
     align-items: center;
     text-align: center;
 }
 input {
-    border: none;
+    border: 2px solid #504f4f;
     background-color: #1d1b1b;
+    border-radius: 30px;
+    height: 5vh;
+    padding: 8px;
 }
+input::placeholder {
+    color: white;
+    padding-left: 10px;
+}
+.teclado {
+    position: absolute;
+    right: 700px;
 
+}
+.nav {
+    grid-area: nav;
+    padding: 1vw;
+}
+.nav button {
+    border-radius: 5px;
+    padding: 8px 13px;
+    background-color: #282828;
+    margin: 1vw;
+}
+.nav button:hover {
+    background-color: #ffffff;
+    color:black;
+}
 .menu {
     grid-area: menu;
+    grid-template-rows: 13vh 13vh 13vh 13vh 13vh 13vh;
     display: grid;
-    gap: 40px;
+    gap: 20px;
     padding: 40px;
 }
 .menu button {
     border-radius: 20%;
 }
-img {
+button img {
     filter: invert(100%);
 }
 .menu img {
     width: auto;
     height: 4vw;
 }
-.header img {
+.header button img {
     width: auto;
     height: 30px;
 }
@@ -76,6 +106,64 @@ button {
 button:hover {
     background-color: #292626;
 }
+.menu button {
+    height: 10vh;
+}
 .main {
     grid-area: main;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
 }
+.video {
+    grid-template-columns: 30px;
+}
+.video:hover {
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.05);
+    background-color: #4e3c51;
+    border-radius: 8px;
+    color: #000;
+    cursor: pointer;
+}
+.video:hover img {
+    border-radius: 8px;
+}
+.capa img {
+    width: auto;
+    height: 267px;
+}
+.descricao {
+    display: grid;
+    grid-template-areas: 
+    "titulo titulo"
+    "canal_foto texto_descricao";
+    grid-template-columns: 70px 1fr;
+    grid-template-rows: 30px;
+
+}
+.titulo {
+    grid-area: titulo;
+    margin: 6px;
+}
+.titulo:hover {
+    color: #b3b0b0;
+    cursor: pointer;
+}
+
+.canal_foto img {
+    grid-area: canal;
+    width: auto;
+    height: 40px;
+    border-radius: 50%;
+    margin: 1vw;
+} 
+.texto_descricao {
+    grid-area: texto_descricao;
+    margin-left: 10px;
+    line-height:10px;
+}
+.texto_descricao p {
+    color:#686060;
+}
+
